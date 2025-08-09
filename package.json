@@ -1,0 +1,23 @@
+{
+  "name": "solana-monorepo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.ts",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "bootstrap": "pnpm install",
+    "dev": "pnpm -w -r run dev",
+    "build": "pnpm -w -r run build",
+    "test": "pnpm -w -r run test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.14.0",
+  "dependencies": {
+    "zod": "^4.0.16"
+  }
+}

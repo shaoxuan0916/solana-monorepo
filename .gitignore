@@ -1,0 +1,13 @@
+# dependencies
+node_modules
+.pnpm-store
+
+# builds
+dist
+build
+*.tsbuildinfo
+
+# misc
+.DS_Store
+.env
+.env.*
